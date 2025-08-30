@@ -1,0 +1,50 @@
+.container {
+    padding: 20px;
+}
+
+.title {
+    font-family: "Creepster", cursive;
+    color: #97ce4c;
+    font-size: 2rem;
+    margin-bottom: 20px;
+    text-shadow: 2px 2px 6px #000;
+}
+
+.list {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    gap: 20px;
+}
+
+.item {
+    background: linear-gradient(135deg, #1d1d1d, #2b2b2b);
+    border: 2px solid #97ce4c;
+    border-radius: 12px;
+    padding: 16px;
+    text-align: center;
+    transition: transform 0.2s ease, box-shadow 0.2s ease,
+        border-color 0.2s ease;
+    box-shadow: 0 0 6px rgba(0, 0, 0, 0.6);
+}
+
+.link {
+    text-decoration: none;
+    color: #97ce4c;
+    font-weight: bold;
+    font-size: 1.1rem;
+    display: block;
+    text-shadow: 1px 1px 4px #000;
+}
+
+@media (hover: hover) and (pointer: fine) {
+    .item:hover {
+        transform: translateY(-6px);
+        box-shadow: 0 0 15px rgba(151, 206, 76, 0.8);
+        border-color: #00b5cc;
+    }
+
+    .link:hover {
+        color: #fff;
+        text-shadow: 0 0 8px #97ce4c;
+    }
+}

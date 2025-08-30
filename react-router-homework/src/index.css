@@ -1,0 +1,31 @@
+@import url('https://fonts.googleapis.com/css2?family=Creepster&display=swap');
+
+body {
+  background: linear-gradient(135deg, #1d1d1d, #2a003f, #001f3f);
+  min-height: 100vh;
+  color: #fff;
+}
+
+
+.title {
+  font-family: 'Creepster', cursive;
+  color: #97ce4c;
+  text-shadow: 2px 2px 6px #000;
+}
+
+.button {
+  background-color: #97ce4c;
+  color: #111;
+  border: none;
+  padding: 10px 16px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.2s;
+}
+
+.button:hover {
+  background-color: #00b5cc;
+  color: white;
+  box-shadow: 0 0 10px rgba(0, 181, 204, 0.7);
+}

@@ -1,0 +1,46 @@
+.container {
+    max-width: 500px;
+    margin: 40px auto;
+    padding: 20px;
+    background-color: #1d1d1d;
+    border-radius: 12px;
+    border: 2px solid #97ce4c;
+    box-shadow: 0 0 20px rgba(151, 206, 76, 0.4);
+    text-align: center; 
+}
+
+.title {
+    font-family: "Creepster", cursive;
+    color: #97ce4c;
+    font-size: 1.8rem;
+    margin-bottom: 20px;
+}
+
+.text {
+    font-size: 1.1rem;
+    margin: 10px 0;
+    color: #fff;
+}
+
+.label {
+    font-weight: bold;
+    color: #00b5cc;
+}
+
+.backButton {
+    margin-top: 20px;
+    padding: 10px 16px;
+    background-color: #97ce4c;
+    border: none;
+    border-radius: 6px;
+    font-size: 1rem;
+    font-weight: bold;
+    color: #1d1d1d;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.backButton:hover {
+    background-color: #00b5cc;
+    transform: translateY(-2px);
+}

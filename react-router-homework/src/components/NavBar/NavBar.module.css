@@ -1,0 +1,45 @@
+.nav {
+    background: linear-gradient(90deg, #97ce4c, #00b5cc);
+    padding: 10px;
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.link {
+    color: black;
+    text-decoration: none;
+    font-family: "Creepster", cursive;
+    font-size: 1.2rem;
+    padding: 5px 10px;
+    border-radius: 6px;
+    transition: background-color 0.3s ease, color 0.3s ease;
+    white-space: nowrap;
+}
+
+.link:hover {
+    background-color: rgba(0, 0, 0, 0.1);
+    color: #fff;
+}
+
+.active {
+    background-color: #222;
+    color: #97ce4c;
+    font-weight: bold;
+}
+
+@media (max-width: 600px) {
+    .nav {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 10px;
+    }
+
+    .link {
+        display: block;
+        text-align: center;
+        font-size: 1.4rem;
+        padding: 12px;
+        width: 100%;
+    }
+}

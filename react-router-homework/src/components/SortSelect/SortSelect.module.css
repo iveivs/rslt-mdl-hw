@@ -1,0 +1,33 @@
+.sort {
+    margin-bottom: 25px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+}
+
+.sort label {
+    font-weight: bold;
+    color: #97ce4c;
+    font-size: 1.1rem;
+    text-shadow: 1px 1px 3px #000;
+}
+
+.sort select {
+    padding: 8px 14px;
+    border-radius: 8px;
+    border: 2px solid #97ce4c;
+    background: linear-gradient(135deg, #1d1d1d, #2b2b2b);
+    color: #97ce4c;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+    box-shadow: 0 0 6px rgba(0, 0, 0, 0.6);
+    transition: all 0.3s ease;
+}
+
+.sort select:hover {
+    border-color: #00b5cc;
+    color: #00b5cc;
+    box-shadow: 0 0 12px rgba(0, 181, 204, 0.7);
+}
